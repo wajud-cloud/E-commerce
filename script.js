@@ -1,5 +1,5 @@
 const products = [
-  { name: "Phone Holder", price: 3000.00, img: "images/Phone holder.jpg" },
+  { name: "Phone Holder", price: 3000.00, img: "images/Phone Holder.jpg" },
   { name: "Headphones", price: 8000, img: "images/Headphones.jpg" },
   { name: "Charger", price: 2500, img: "images/Charger.jpg" },
   { name: "Ring Light", price: 12000, img: "images/Ring Light.jpg" },
@@ -10,7 +10,7 @@ const products = [
   { name: "Backwood", price: 15000, img: "images/Backwood.jpg" },
   { name: "Hair Dryer", price: 9000, img: "images/Hair Dryer.jpg" },
   { name: "Towel", price: 5000, img: "images/Towel.jpg" },
-  { name: "Vases", price: 4000, img:"images/vases.jpg" },
+  { name: "Vases", price: 4000, img:"images/Vases.jpg" },
 ];
 
 let cart = JSON.parse(localStorage.getItem("cart")) || [];
